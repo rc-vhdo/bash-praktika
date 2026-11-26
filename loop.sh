@@ -1,0 +1,5 @@
+#1/usr/bin/env bash
+
+for thing in $@; do
+	echo $thing
+done
